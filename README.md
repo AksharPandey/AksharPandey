@@ -41,22 +41,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-05122A?style=for-the-badge&logo=jupyter&logoColor=F37626)
 ![PyCharm](https://img.shields.io/badge/PyCharm-05122A?style=for-the-badge&logo=pycharm&logoColor=white)
 
----
 
-### 🛠 Projects
-
-| Project | Description |
-|---|---|
-| ♟ **Chess Engine** | Minimax bot with alpha-beta pruning. Full rule implementation including en passant. Achieved 1300 rating in online play. |
-| 🃏 **Poker Evaluator** | Monte Carlo hand equity simulator. Full tiebreaker and kicker logic across all hand rankings. 99% accuracy over 100k+ simulations. |
-| 📈 **Options Pricer** | Monte Carlo options pricing via Geometric Brownian Motion. Supports Put/Call with configurable volatility and simulation count. |
-
----
-
-### 🔨 Currently Building
-> Something new. Check back soon.
-
----
 
 ### 📊 GitHub Stats
 
